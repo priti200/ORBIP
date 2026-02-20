@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --orbip-bg: #f8fafc;
+  --orbip-text: #1f2937;
+  --orbip-muted: #6b7280;
+  --orbip-accent: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--orbip-bg);
+  color: var(--orbip-text);
+}
