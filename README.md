@@ -586,7 +586,3 @@ Before production use:
 - Add scenario simulation for preventive action portfolios.
 - Add PDF report export and scheduled email delivery.
 - Add role-based dashboards for SRE, engineering manager, and executives.
-
-## License
-
-MIT
